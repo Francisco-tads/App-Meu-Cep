@@ -57,6 +57,28 @@ export const Container = styled.div`
     span {
       margin-bottom: 9px;
     }
+    .numeroContainer {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #1e90ff;
+      border-radius: 25px;
+      padding: 8px 16px;
+      margin: 8px 0;
+      width: 220px;
+      .numeroInput {
+        background-color: transparent;
+        border: 0;
+        outline: none;
+        color: white;
+        font-size: 15px;
+        margin-left: 8px;
+        width: 100%;
+        &::placeholder {
+          color: rgba(255, 255, 255, 0.85);
+        }
+      }
+    }
     .mapButton {
       background-color: #1e90ff;
       color: white;
